@@ -1,11 +1,12 @@
 {
 	"id": "pawnbroker",
 	"name": "The Pawnbroker",
-	"version": "1.1.0",
+	"version": "1.1.1",
 	"author": "Direction Down",
 	"repo": "vblacksquare/direction-down-pawnbroker",
 	"api": "1.29",
 	"side": "both",
+	"picture": "picture.jpg",
 	"tags": ["boss", "sound"],
 	"entry": "main.gd",
 	"languages": ["ru", "en"],

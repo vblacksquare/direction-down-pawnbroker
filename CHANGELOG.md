@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- A picture for the list of mods: her face.
+
 ## 1.1.0
 
 Needs mod API 1.29.
